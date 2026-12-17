@@ -1,4 +1,4 @@
-# Apartment Management System
+# 🏢 Apartment Management System
 
 ![CI](https://github.com/mbsoroush/ApartmentManagementSystem/actions/workflows/ci.yml/badge.svg)
 
@@ -107,3 +107,7 @@ Settings are read from environment variables, with defaults for local developmen
 | `DJANGO_ALLOWED_HOSTS` | `localhost,127.0.0.1` | Comma-separated host names |
 
 See `.env.example` in the Django folder.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
